@@ -9,7 +9,7 @@ covered it — so this does.
 ![Example output](examples/example-output.png)
 
 Left: your headline. Right: the real app window, framed and shadowed. Rendered
-at every size Apple accepts.
+at 2880×1800 and 1280×800.
 
 ## Why a separate tool
 
@@ -138,7 +138,7 @@ bars, notification banners, other windows caught in the frame.
 
 ## How it works
 
-One Swift file, roughly 300 lines, using only CoreGraphics, CoreText and
+One Swift file, about 560 lines, using only CoreGraphics, CoreText and
 ImageIO. It composites your capture onto a generated background, flows the
 headline and subhead from a single anchor so short text does not leave holes,
 and writes flattened RGB PNGs with no alpha channel.
